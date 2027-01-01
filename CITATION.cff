@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software or the KPL-RSM architecture in your research, please cite the following paper and this repository."
+title: "KPL-RSM-Umbrella-Artifact"
+version: 1.0.0
+date-released: 2027-02-01
+authors:
+  - family-names: Karimi
+    given-names: Mohsen
+    orcid: "https://orcid.org/0009-0004-1055-8267"
+    affiliation: "Independent Researcher, Zanjan, Iran"
+repository-code: "https://github.com/mohsensbu-jpg/KPL-RSM-Umbrella-Artifact"
+keywords:
+  - "combinatorial optimization"
+  - "square packing"
+  - "KPL-RSM"
+  - "pattern learning"
+  - "Costas arrays"
+  - "reproducible research"
+  - "permutation rational functions"
+license: CC-BY-4.0
